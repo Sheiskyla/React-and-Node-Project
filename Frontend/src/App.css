@@ -1,0 +1,73 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffd1dc;
+  font-family: sans-serif;
+}
+
+.card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  width: 380px;
+  text-align: center;
+}
+
+h2 { color: #ff85a1; margin-bottom: 20px; }
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 6px 0;
+  border: 1px solid #ffebee;
+  border-radius: 10px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.main-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #ffb3c1;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background: #fff5f7;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+.todo-text { color: #ff758c; font-weight: 500; }
+
+.action-btns button {
+  margin-left: 5px;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.edit-btn { background: #ffebee; color: #ff85a1; }
+.del-btn { background: #ffb3c1; color: white; }
+
+.switch-link {
+  display: block;
+  margin-top: 15px;
+  color: #ff85a1;
+  text-decoration: none;
+  font-size: 14px;
+}
